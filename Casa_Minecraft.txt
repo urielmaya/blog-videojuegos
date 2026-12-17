@@ -1,0 +1,9 @@
+
+
+1. Reúne los materiales básicos: Tala árboles para conseguir madera, pica piedra para hacer herramientas resistentes y reúne carbón o arena para fabricar antorchas y cristal.
+2. Elige y aplana el terreno: Busca una zona plana y segura, preferiblemente cerca de recursos como agua o árboles, y limpia la hierba o bloques irregulares.
+3. Traza los cimientos y levanta las paredes: Marca el contorno de la casa con piedra o troncos (por ejemplo, de 7x9 bloques) y sube las paredes a una altura de 3 o 4 bloques para tener buen espacio interior.
+4. Coloca puertas y ventanas: Deja un hueco de 1x2 bloques en el frente para poner una puerta de madera y abre espacios en los muros para colocar paneles de cristal.
+5. Construye el techo: Cierra la parte superior usando losas o escaleras de madera en forma inclinada para darle un mejor acabado y evitar que aparezcan enemigos arriba.
+6. Ilumina el interior y exterior: Coloca antorchas en las paredes internas y alrededor de la entrada para impedir la aparición de monstruos durante la noche.
+7. Equipa lo esencial adentro: Instala una mesa de trabajo, un horno, cofres para guardar objetos y una cama para establecer tu punto de reaparición.
