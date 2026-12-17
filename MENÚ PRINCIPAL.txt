@@ -1,0 +1,15 @@
+     MENÚ PRINCIPAL DEL BLOG DE VIDEOJUEGOS 
+
+1. INICIO 
+   - Nombre del blog y logotipo principal
+   - Tema visual / Paleta de colores
+
+2. ARTÍCULOS Y GUÍAS
+   - Guía destacada: Cómo construir una casa en Minecraft
+
+3. RESEÑAS Y CALIFICACIONES
+   - Puntuación y análisis de videojuegos 
+
+4. FUENTES Y REFERENCIAS
+   - Enlaces oficiales y sitios de consulta
+
